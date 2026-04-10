@@ -1,4 +1,5 @@
-# Chess Coach MVP — прямые runtime-зависимости: streamlit, python-chess (шахматы + UCI к Stockfish), httpx (HTTP к облачному LLM API).
+# Chess Coach MVP — прямые runtime-зависимости: streamlit, python-chess (шахматы + UCI к Stockfish),
+# httpx (HTTP к облачному LLM API), python-dotenv (загрузка переменных из .env).
 # Воспроизведение окружения (Windows, из корня репозитория):
 #   py -3.11 -m venv .venv
 #   .\.venv\Scripts\pip install -r requirements.txt
@@ -35,6 +36,7 @@ pyarrow==23.0.1
 pydeck==0.9.1
 python-chess==1.999
 python-dateutil==2.9.0.post0
+python-dotenv==1.2.2
 referencing==0.37.0
 requests==2.33.1
 rpds-py==0.30.0
